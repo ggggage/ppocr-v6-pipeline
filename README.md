@@ -115,4 +115,18 @@ scripts\     安装与测速入口
 
 ## 7. 许可
 
-代码 MIT（见 [LICENSE](LICENSE)）。第三方组件与模型许可见 [ATTRIBUTION.md](ATTRIBUTION.md)。
+本项目采用 **双许可**：
+
+| 你的场景 | 用哪个 |
+|---|---|
+| 个人/研究/内部使用，或愿意把衍生作品也开源 | **[AGPL-3.0](LICENSE)**（免费） |
+| 要并入闭源产品、要在不公开源码的前提下对外提供服务，或公司政策禁止 copyleft 依赖 | **[商业许可](LICENSE-COMMERCIAL.md)**（付费） |
+
+要点：
+
+- 默认许可是 AGPL-3.0：**分发或通过网络提供服务**时，衍生作品必须以 AGPL-3.0 提供完整源码（含 §13 远程交互条款）；
+- 公司内部自用、不分发也不对外提供服务，不触发开源义务；
+- 想闭源商用，请购买商业许可，不必遵守 AGPL；
+- 第三方组件与模型（ONNX Runtime、PP-OCRv6、pypdfium2、OpenCV 等）**不在此双许可范围内**，见 [ATTRIBUTION.md](ATTRIBUTION.md)。
+
+贡献前请先签 [CLA](CLA-INDIVIDUAL.md)：双许可在法务上要求维护者能对全部代码再许可，细则见 [CONTRIBUTING.md](CONTRIBUTING.md)。
