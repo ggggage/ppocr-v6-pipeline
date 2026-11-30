@@ -9,6 +9,11 @@
 
 ## 先说清楚这是个什么东西
 
+> 只记三件事也行：
+> ① 模型不进仓库，自己下，`inference.yml` 里没有 vocab 就用 `scripts\make_vocab.py` 生成；
+> ② 装完先验 `CUDAExecutionProvider`，没看到就是白装；
+> ③ 跑完别只看进程，看哨兵——`expected` 和 `received` 对得上才算真跑完。
+
 一句话：**把一柜子 PDF 变成能全文搜索的文本，全程本地，不联网、不上传、不调 API。**
 
 本文这套配置在一张 Tesla V100-16GB 上跑完过 2000 万页以上，**持续 6.0–6.5 页/秒**。

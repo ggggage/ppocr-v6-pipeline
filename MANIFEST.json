@@ -58,8 +58,8 @@
     },
     {
       "path": "README.zh-CN.md",
-      "bytes": 9638,
-      "sha256": "1410065121b237f914103ac75ac1dee2ca61d87aa522c04f9b4a5f54c63ea3a9"
+      "bytes": 9947,
+      "sha256": "7c9a59169bad3b8c3cad97fcda1469b4b1c9c33e1601e50503511b47e84142d5"
     },
     {
       "path": "benchmarks/results-2026-11.json",
@@ -73,38 +73,38 @@
     },
     {
       "path": "docs/ARCHITECTURE.md",
-      "bytes": 4624,
-      "sha256": "c2bb1494df71fd172439e7d5c7b155922cc160dc944160fc81bacfa5d655a039"
+      "bytes": 3762,
+      "sha256": "9e0d0f92961c97febf556697be02fb32ddd82092bf7b64b0aef9f3112c52cb49"
     },
     {
       "path": "docs/BENCHMARKS.md",
-      "bytes": 4212,
-      "sha256": "8cc0b40e99469f56ccd724680a04774b47bfdb1ef84db05ce9ad92acc57a1523"
+      "bytes": 3566,
+      "sha256": "868eceb5759e4c3f881fe3a79d957c9ba6ea65e60b1c7e6a9d86e58ea3ffbdb5"
     },
     {
       "path": "docs/COMPLIANCE.md",
-      "bytes": 3385,
-      "sha256": "581eb0e348b358656e8b5758ce8851e4ab808e9a3dab1582904d4d56f46922e2"
+      "bytes": 2055,
+      "sha256": "a018636159ff1cd7be15cb7672d527d598cd66716bf1ff2218fa1cf8cb2341d0"
     },
     {
       "path": "docs/CONFIGURATION.md",
-      "bytes": 3463,
-      "sha256": "79813095fdfb852623fe1b85627e02fc45fce8081ece0dbbd63ad2ad8521ac44"
+      "bytes": 3051,
+      "sha256": "aff464f37562b5b269f38cd2bd7cea43cd5511cf53c77429f5f2b9e3a85dbc5e"
     },
     {
       "path": "docs/OPERATIONS.md",
-      "bytes": 4402,
-      "sha256": "04051be7e75dce662a54dd027866144065d8d518cd25d876d37460dfa7c45697"
+      "bytes": 3746,
+      "sha256": "a0adfde398a091575b05e0ab2f179cb8fd49fc994c8e15d010752b14c26b3cd5"
     },
     {
       "path": "docs/PRIVACY.md",
-      "bytes": 2075,
-      "sha256": "322637bc5b68ece0db5604e5a99e76c65cf6b0d600ed865833cde03f5178d594"
+      "bytes": 1385,
+      "sha256": "85b06df7f081323b0bcc63067e4c54522010e67eb6bce64275fe6905c4575c5e"
     },
     {
       "path": "docs/TROUBLESHOOTING.md",
-      "bytes": 3363,
-      "sha256": "b5c875ebbded783062b389e7704b801595e4b0bc815d0d941e7c93503e347798"
+      "bytes": 2676,
+      "sha256": "5b72fc84d94b3cf3f4d56c2075ebcd867a73bb2b4d09ac48964e6a9ea545db4c"
     },
     {
       "path": "runtime/config.ps1",
