@@ -18,13 +18,13 @@
     },
     {
       "path": "CLA-INDIVIDUAL.md",
-      "bytes": 2992,
-      "sha256": "ad38a432ad59bbfe296b9e8a2872ed7a149fbb2be73da2f9a98ce621c0f7816d"
+      "bytes": 3063,
+      "sha256": "68b0cd251c4d87a4657b5e1a906bddd5c5eb5ecc17c45c28bd64157981d95ea8"
     },
     {
       "path": "CONTRIBUTING.md",
-      "bytes": 2788,
-      "sha256": "50e8a30af67104e9b077c1f05c453bbed948288bfacf160bfa7f9405a8f8e78b"
+      "bytes": 2836,
+      "sha256": "a65aa32173246b6b1133f77a5bd7e511b0e646d5ab3df1f365232ead4d1b9bfa"
     },
     {
       "path": "LICENSE",
@@ -33,13 +33,13 @@
     },
     {
       "path": "LICENSE-COMMERCIAL.md",
-      "bytes": 2111,
-      "sha256": "b6b6c81bf38c5af4b80fac58e7fd98eed870eaba27808c8cfb8fd97dea068041"
+      "bytes": 2126,
+      "sha256": "d5cd14b0d9c3dc48ae37c3923f2d3eaa0991c1485c5c0dad2a971afc07fc9803"
     },
     {
       "path": "NOTICE",
-      "bytes": 1121,
-      "sha256": "4e12f58536c832d5be946a1218ae8a513aacf47648cacfd718d5a8408f09e2a7"
+      "bytes": 1117,
+      "sha256": "7a7e0942b3c15bfac97b1c41cb9043f329e7ae55eb9dc5e3a633167b436157d3"
     },
     {
       "path": "README.md",

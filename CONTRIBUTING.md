@@ -11,7 +11,7 @@
 I have read and agree to the CLA (v1.0). GitHub: @<你的用户名> <你的邮箱>
 ```
 
-协议全文见 [CLA-INDIVIDUAL.md](CLA-INDIVIDUAL.md)。企业贡献请先联系 `<YOUR_EMAIL>` 索取 CCLA。
+协议全文见 [CLA-INDIVIDUAL.md](CLA-INDIVIDUAL.md)。企业贡献请在本仓库 Issues 里开一条标题前缀 `[CCLA]` 的讨论索取公司版协议。
 不签 CLA 的 PR 会被礼貌关闭——这不是不信任，而是双许可在法务上的必要条件。
 
 ## 2. 什么改动受欢迎
