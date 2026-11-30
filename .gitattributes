@@ -1,0 +1,18 @@
+# 统一换行，避免 Windows 检出时整仓库显示"已修改"
+* text=auto
+
+*.py    text eol=lf
+*.md    text eol=lf
+*.json  text eol=lf
+*.txt   text eol=lf
+*.yml   text eol=lf
+*.ps1   text eol=crlf
+*.bat   text eol=crlf
+*.cmd   text eol=crlf
+
+# 二进制/产物（理论上不会出现在本仓库，防御性忽略）
+*.onnx   binary
+*.db     binary
+*.png    binary
+*.jpg    binary
+*.pdf    binary

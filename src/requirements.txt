@@ -1,0 +1,17 @@
+# kb_v2 依赖清单
+#
+# 纯 CPU 阶段(P0/P1)零额外依赖: 直接复用 {{LEGACY}}\tools\mineru-venv
+#   已内置 pypdf / pypdfium2 / pypandoc-binary / python-docx / mobi /
+#           beautifulsoup4 / charset-normalizer / ftfy / regex
+#   (中文检索用零依赖的字符二元组, 无需 jieba)
+#
+# GPU 阶段(P2 OCR)需要:
+# paddleocr>=2.7
+# paddlepaddle-gpu==2.6.2     # 2080Ti(sm_75)可用; 无 GPU 用 paddlepaddle(CPU)
+#
+# GPU 阶段(P3 向量)需要:
+# sentence-transformers>=2.7
+# sqlite-vec>=0.1.6            # 向量表(可选; 缺失则退化到 JSON 列)
+#
+# 检索服务(P4)已装 fastapi, 需补:
+# uvicorn[standard]
