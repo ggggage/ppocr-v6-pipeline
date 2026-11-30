@@ -53,8 +53,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 6290,
-      "sha256": "7217d169fc8b1c967fe7c2c135bf74f4b8fffc123369e6f22f26b6b7f282ef80"
+      "bytes": 6370,
+      "sha256": "0df3d0431ced780a540916152ec8919626ff587e2d31dd594beaab1166e4e3e0"
     },
     {
       "path": "benchmarks/results-2026-11.json",
@@ -183,8 +183,8 @@
     },
     {
       "path": "src/requirements.txt",
-      "bytes": 640,
-      "sha256": "50d8f68637b6bed7b2831722467ca5fb1a17a3f2c266169cdb76693f64a5ef5c"
+      "bytes": 1671,
+      "sha256": "a7a0fce540eed80b716d664bcabf7dc700a306e0483515a28f6f1bbc3d99af5d"
     },
     {
       "path": "src/stage0_scan.py",

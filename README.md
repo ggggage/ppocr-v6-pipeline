@@ -47,7 +47,7 @@ P2 内部是无锁流水线（每级一组线程 + 有界队列），不是「�
 # 1) 装依赖（建议虚拟环境）
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r src\requirements.txt
-.\.venv\Scripts\python.exe -m pip install onnxruntime-gpu==1.19.2
+.\.venv\Scripts\python.exe -c "import onnxruntime as o; print(o.__version__, o.get_available_providers())"   # 必须看到 CUDAExecutionProvider
 
 # 2) 放模型（见 ATTRIBUTION.md 的下载清单）
 #    models\PP-OCRv6_medium_det_onnx\inference.onnx

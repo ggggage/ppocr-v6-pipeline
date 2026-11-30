@@ -1,17 +1,38 @@
-# kb_v2 依赖清单
+# ppocr-v6-pipeline 依赖清单
+# ---------------------------------------------------------------------------
+# 安装:
+#   python -m venv .venv
+#   .\.venv\Scripts\python.exe -m pip install -r src\requirements.txt
 #
-# 纯 CPU 阶段(P0/P1)零额外依赖: 直接复用 {{LEGACY}}\tools\mineru-venv
-#   已内置 pypdf / pypdfium2 / pypandoc-binary / python-docx / mobi /
-#           beautifulsoup4 / charset-normalizer / ftfy / regex
-#   (中文检索用零依赖的字符二元组, 无需 jieba)
-#
-# GPU 阶段(P2 OCR)需要:
-# paddleocr>=2.7
-# paddlepaddle-gpu==2.6.2     # 2080Ti(sm_75)可用; 无 GPU 用 paddlepaddle(CPU)
-#
-# GPU 阶段(P3 向量)需要:
+# 注意: onnxruntime-gpu 的版本要与你的 CUDA/cuDNN 匹配；不匹配时会静默回退 CPU，
+#       表现为"能跑但极慢"。装完用下面一行自检：
+#   python -c "import onnxruntime as o;print(o.__version__, o.get_available_providers())"
+# 期望看到 'CUDAExecutionProvider'。
+# ---------------------------------------------------------------------------
+
+# ---- 核心（P0/P2 必需）----
+onnxruntime-gpu==1.19.2     # 无 NVIDIA 显卡时改为 onnxruntime==1.19.2
+numpy>=1.24,<2.2            # 2.2+ 与部分 onnxruntime 版本 ABI 不兼容
+opencv-python-headless>=4.8 # 裁图(warpPerspective)/缩放，释放 GIL，可多线程并行
+pypdfium2>=4.25             # PDF 渲染（比 pymupdf 轻，且无商业授权问题）
+PyYAML>=6.0                 # 读 inference.yml（字符表/配置）
+
+# ---- 可选：图片输入 ----
+Pillow>=10.0                # 单张图片输入、可视化预览
+
+# ---- 可选：未使用 argmax 模型时的字符解码 ----
+paddleocr>=2.7              # 仅用其 CTCLabelDecode；用 argmax 模型时可不装
+
+# ---- 可选：P1 直接抽文本（epub/docx/html/mobi）----
+pypandoc-binary>=1.12
+python-docx>=1.1
+beautifulsoup4>=4.12
+charset-normalizer>=3.0
+ftfy>=6.1
+
+# ---- 可选：核显后端（Intel iGPU / OpenVINO）----
+# openvino>=2024.0
+
+# ---- 可选：P3/P4 向量检索（本仓库不含这两个阶段的实现）----
 # sentence-transformers>=2.7
-# sqlite-vec>=0.1.6            # 向量表(可选; 缺失则退化到 JSON 列)
-#
-# 检索服务(P4)已装 fastapi, 需补:
-# uvicorn[standard]
+# sqlite-vec>=0.1.6
