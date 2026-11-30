@@ -53,8 +53,13 @@
     },
     {
       "path": "README.md",
-      "bytes": 6370,
-      "sha256": "0df3d0431ced780a540916152ec8919626ff587e2d31dd594beaab1166e4e3e0"
+      "bytes": 6751,
+      "sha256": "a233c6716d2d9a255a0dc52297ca78a0c8bdd2a02155526601d36b342bb68382"
+    },
+    {
+      "path": "README.zh-CN.md",
+      "bytes": 7593,
+      "sha256": "d272e0b208d545d06f6ccb8fd4a59b4c0c50edabe91e3bff11aa919ab15acb8b"
     },
     {
       "path": "benchmarks/results-2026-11.json",
