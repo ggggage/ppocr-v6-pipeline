@@ -7,6 +7,16 @@
       "sha256": "70e7caa93b01c12e45a21155c102cc2eea6d3854871c73786e7cb30abcbfdefd"
     },
     {
+      "path": ".github/ISSUE_TEMPLATE/bug_report.md",
+      "bytes": 719,
+      "sha256": "d70746272883201c18365f7b5bd8c45bf0511a1c4cf7a45d94210cd2463b4774"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/commercial.md",
+      "bytes": 1096,
+      "sha256": "dddc0fd9aa34af3801fc00b21eec1fa20eaa02a577e558a58d3799de91ad6f03"
+    },
+    {
       "path": ".gitignore",
       "bytes": 286,
       "sha256": "9e9086a4512ff6e2968522fbc61be44c3648eef7aacbf7ad44e040d341a46545"
